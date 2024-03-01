@@ -8,8 +8,9 @@ class ProcessJobs:
 
     def read(self, path: str) -> List[Dict]:
         with open(path, encoding="utf-8") as jobs_csv:
-            result = csv.DictReader(jobs_csv)
-        return result
+            result = csv.DictReader(jobs_csv, delimiter=",")
+            self.jobs_list = list(result)
+        return self.jobs_list
 
     def get_unique_job_types(self) -> List[str]:
         pass
