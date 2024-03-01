@@ -1,12 +1,15 @@
 from typing import List, Dict
+import csv
 
 
 class ProcessJobs:
     def __init__(self) -> None:
         self.jobs_list = list()
 
-    def read(self) -> List[Dict]:
-        pass
+    def read(path: str) -> List[Dict]:
+        with open(path, encoding="utf-8") as jobs_csv:
+            result = csv.DictReader(jobs_csv)
+        return result
 
     def get_unique_job_types(self) -> List[str]:
         pass
