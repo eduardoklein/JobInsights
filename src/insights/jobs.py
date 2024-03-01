@@ -25,7 +25,7 @@ class ProcessJobs:
             raise TypeError("filter_criteria deve ser um dicionário.")
 
         filtered_jobs = list()
-        for job in self.jobs_list:
+        for job in jobs_list:
             if all(
                 job.get(key) == value for key, value in filter_criteria.items()
             ):
