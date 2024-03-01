@@ -1,6 +1,8 @@
 from src.insights.jobs import ProcessJobs
 from typing import List
 
+"""Commit"""
+
 
 class ProcessIndustries(ProcessJobs):
     def __init__(self):
