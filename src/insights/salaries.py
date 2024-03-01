@@ -9,7 +9,7 @@ class ProcessSalaries(ProcessJobs):
     def get_max_salary(self) -> int:
         max_salary = 0
         for job in self.jobs_list:
-            salary = job("max_salary")
+            salary = job["max_salary"]
             salary = int(salary)
             if salary > max_salary:
                 max_salary = salary
