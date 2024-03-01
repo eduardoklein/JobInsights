@@ -7,12 +7,11 @@ class ProcessSalaries(ProcessJobs):
         super().__init__()
 
     def get_max_salary(self) -> int:
-        max_salary_value = 0
+        max_salary_value = list()
         for job in self.jobs_list:
-            salary = job["max_salary"]
-        if salary.strip().isdigit():
-            max_salary_value = max(max_salary_value, int(salary))
-        return max_salary_value
+            if job["max_salary"].strip().isdigit():
+                max_salary_value.append(int(job["max_salary"]))
+        return max(max_salary_value)
 
     def get_min_salary(self) -> int:
         pass
