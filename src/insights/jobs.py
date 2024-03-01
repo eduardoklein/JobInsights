@@ -6,7 +6,7 @@ class ProcessJobs:
     def __init__(self) -> None:
         self.jobs_list = list()
 
-    def read(path: str) -> List[Dict]:
+    def read(self, path: str) -> List[Dict]:
         with open(path, encoding="utf-8") as jobs_csv:
             result = csv.DictReader(jobs_csv)
         return result
