@@ -14,7 +14,11 @@ class ProcessSalaries(ProcessJobs):
         return max(max_salary_value)
 
     def get_min_salary(self) -> int:
-        pass
+        min_salary_value = list()
+        for job in self.jobs_list:
+            if job["min_salary"].strip().isdigit():
+                min_salary_value.append(int(job["max_salary"]))
+        return min(min_salary_value)
 
     def matches_salary_range(self, job: Dict, salary: Union[int, str]) -> bool:
         pass
